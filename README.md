@@ -116,7 +116,6 @@ This is a sample project for educational purposes.
 
 **Nidhi Kanwar**
 - GitHub: [@Nikanwar3](https://github.com/Nikanwar3)
-- LinkedIn: [Your Profile](https://linkedin.com/in/YOUR_PROFILE)
 
 ## 🙏 Acknowledgments
 
